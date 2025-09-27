@@ -17,13 +17,16 @@ async function food(country){
     
     for(let meal of meals){
         let div = document.createElement("div");
+        div.className = ("card")
         
 
         let h2 = document.createElement("h2");
         h2.textContent = meal.strMeal;
+        
 
         let img = document.createElement("img");
         img.src= meal.strMealThumb;
+        img.className = "image";
 
         div.appendChild(img);
         div.appendChild(h2);
